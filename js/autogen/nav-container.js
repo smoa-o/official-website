@@ -3,11 +3,10 @@ document.addEventListener('DOMContentLoaded', () => {
 		item.innerHTML = `
 			<a href="/" class="base-a">
 				<img src="/assets/smoa-logo-nobackground.svg" alt="SMOA Logo (No Background)">
-				&nbsp;
-				<b>SMOA</b>
 			</a>
+			<b>SMOA</b>
 			<nav>
-				<a href="/" class="base-a">Home</a>
+				<a href="/" class="base-a"><b>Home</b></a>
 			</nav>
 		`;
 	});
