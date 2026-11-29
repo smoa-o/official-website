@@ -7,3 +7,8 @@
 	align-items: center;
 	gap: 1rem;
 }
+
+.nav-container img {
+  width: 3rem;
+  height: 3rem;
+}
