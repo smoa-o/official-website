@@ -2,7 +2,7 @@
 	margin-left: auto;
 }
 
-.nav-container {
+.inner-nav {
 	display: flex;
 	align-items: flex-start;
 	gap: 1rem;

@@ -1,13 +1,18 @@
-document.addEventListener('DOMContentLoaded', () => {
-	document.querySelectorAll('.nav-container').forEach(item => {
-		item.innerHTML = `
-			<a href="/" class="base-a">
-				<img src="/assets/smoa-logo-nobackground.svg" alt="SMOA Logo (No Background)">
-			</a>
-			<b>SMOA</b>
-			<nav>
-				<a href="/" class="base-a"><b>Home</b></a>
-			</nav>
-		`;
+fetch('/tpl/nav-container.htm')
+	.then(res => res.text())
+	.then(html => {
+		const template = document.createElement('template');
+		template.innerHTML = html;
+
+		function render() {
+			document.querySelectorAll('.nav-container').forEach(item => {
+				item.appendChild(template.content.cloneNode(true));
+			});
+		}
+
+		if (document.readyState === 'loading') {
+			document.addEventListener('DOMContentLoaded', render);
+		} else {
+			render();
+		}
 	});
-});
