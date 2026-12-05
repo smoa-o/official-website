@@ -1,0 +1,20 @@
+.screen {
+	display: flex;
+	width: 100vw;
+}
+
+.screen.state-bar {
+	flex: 1;
+}
+
+.screen.new-post {
+	flex: 2;
+}
+
+.screen > div {
+	border-left: 1px solid #ddd;
+}
+
+.screen > div:first-child {
+	border-left: none;
+}
