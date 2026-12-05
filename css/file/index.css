@@ -14,6 +14,12 @@
 	padding: 16px;
 }
 
-.screen > div:first-child {
-	border-left: none;
+.screen > div:not(:first-child)::before {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0;
+	bottom: 0;
+	width: 1px;
+	background: #ddd;
 }
