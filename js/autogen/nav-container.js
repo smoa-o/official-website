@@ -1,5 +1,6 @@
-let tmp = params.get('lang');
-let isCh = tmp === null ? false : (tmp == 'zh');
+const params = new URLSearchParams(location.search);
+const tmp = params.get('lang');
+const isCh = tmp === null ? false : (tmp == 'zh');
 
 document.querySelectorAll('.nav-container').forEach(item => {
 	item.innerHTML = `
