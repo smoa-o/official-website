@@ -1,10 +1,7 @@
 .screen {
 	display: flex;
 	width: 100vw;
-}
-
-.screen.state-bar {
-	flex: 1;
+	align-items: stretch;
 }
 
 .screen.new-post {
@@ -12,7 +9,9 @@
 }
 
 .screen > div {
+	flex: 1;
 	border-left: 1px solid #ddd;
+	padding: 16px;
 }
 
 .screen > div:first-child {
