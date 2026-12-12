@@ -1,25 +1,19 @@
 .screen {
 	display: flex;
 	width: 100vw;
+	height: 100vh;
 	align-items: stretch;
 }
 
-.screen.new-post {
+.screen .state-bar {
+	flex: 1;
+}
+
+.screen .new-post {
 	flex: 2;
+	border-left: 0.15rem solid #ddd;
 }
 
 .screen > div {
-	flex: 1;
-	border-left: 1px solid #ddd;
-	padding: 16px;
-}
-
-.screen > div:not(:first-child)::before {
-	content: '';
-	position: absolute;
-	left: 0;
-	top: 0;
-	bottom: 0;
-	width: 1px;
-	background: #ddd;
+	padding: 0.9rem;
 }
