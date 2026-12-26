@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
 			</a>
 			<b>SMOA</b>
 			<nav>
+				<a href="/members/" class="base-a"><b>成员列表</b></a>
 				<a href="/" class="base-a"><b>主页</b></a>
 			</nav>
 		`;
