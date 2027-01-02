@@ -17,3 +17,8 @@
 .screen > div {
 	padding: 0.9rem;
 }
+
+.text .state {
+	text-align: right;
+	flex: 2;
+}
